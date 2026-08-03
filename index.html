@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EarnX — Trade with Intelligence</title>
+<meta name="description" content="EarnX is an AI-assisted crypto trading platform built for clarity, speed, and confidence.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Bootstrap -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<link rel="shortcut icon" href="assets/images/x-mark.png" type="image/x-icon">
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader">
+  <div class="preloader-inner">
+    <svg class="x-draw" viewBox="0 0 120 120" width="90" height="90">
+      <path class="x-stroke x-stroke-1" d="M14,14 L106,106" />
+      <path class="x-stroke x-stroke-2" d="M106,14 L14,106" />
+    </svg>
+    <div class="preloader-word">
+      <span>EARN</span><span class="x-letter">X</span>
+    </div>
+    <div class="preloader-bar"><span></span></div>
+  </div>
+</div>
+
+<!-- ============ CURSOR GLOW (decorative) ============ -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar navbar-expand-lg earnx-nav fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#top">
+      <img src="assets/images/logo.png" alt="EarnX" height="22">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent" aria-label="Toggle navigation">
+      <span class="toggler-line"></span>
+      <span class="toggler-line"></span>
+      <span class="toggler-line"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navContent">
+      <ul class="navbar-nav mx-auto gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+        <li class="nav-item"><a class="nav-link" href="#platform">Platform</a></li>
+        <li class="nav-item"><a class="nav-link" href="#security">Security</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+        <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+        <a href="#" class="nav-link px-0 login-link">Log in</a>
+        <a href="#cta" class="btn btn-earnx-solid btn-sm">Get started <i class="bi bi-arrow-up-right"></i></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="hero-field" aria-hidden="true">
+    <span class="hero-x hx-1">×</span>
+    <span class="hero-x hx-2">×</span>
+    <span class="hero-x hx-3">×</span>
+    <span class="hero-x hx-4">×</span>
+  </div>
+
+  <div class="container hero-content">
+
+    <div class="floating-pill pill-a" data-float>
+      <span class="pill-dot" style="background:#7c5cff"></span> Bitora
+    </div>
+    <div class="floating-pill pill-b" data-float>
+      <span class="pill-dot" style="background:#16a37e"></span> Coinza
+    </div>
+    <div class="floating-pill pill-c" data-float>
+      <span class="pill-dot" style="background:var(--accent)"></span> Chainly
+    </div>
+    <div class="floating-pill pill-d" data-float>
+      <span class="pill-dot" style="background:#2b8fe0"></span> Nexbit
+    </div>
+
+    <div class="text-center mx-auto hero-copy" data-reveal>
+      <span class="eyebrow"><i class="bi bi-stars"></i> AI-assisted trade signals</span>
+      <h1 class="hero-title">Trade with clarity.<br>Earn with <span class="ink-accent">intent<span class="x-dot">×</span></span></h1>
+      <p class="hero-sub">EarnX reads the market noise so you don't have to — real-time signals, guarded execution, and a wallet that always shows you the truth.</p>
+      <div class="d-flex flex-column flex-sm-row justify-content-center gap-3 hero-actions">
+        <a href="#cta" class="btn btn-earnx-solid btn-lg">Start trading free <i class="bi bi-arrow-up-right"></i></a>
+        <a href="#platform" class="btn btn-earnx-ghost btn-lg"><i class="bi bi-play-circle"></i> See it in action</a>
+      </div>
+    </div>
+
+    <!-- Dashboard mock -->
+    <div class="hero-panel" data-reveal>
+      <div class="row g-3 g-lg-4 justify-content-center">
+        <div class="col-11 col-md-4">
+          <div class="panel-card card-markets">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <span class="card-label">Markets</span>
+              <span class="card-link">See all</span>
+            </div>
+            <div class="market-row">
+              <span class="coin"><i class="coin-dot" style="background:#2b8fe0"></i>BTA</span>
+              <span class="spark spark-up"></span>
+              <span class="price">$28,059.35</span>
+            </div>
+            <div class="market-row">
+              <span class="coin"><i class="coin-dot" style="background:var(--accent)"></i>CHY</span>
+              <span class="spark spark-up"></span>
+              <span class="price">$28,059.35</span>
+            </div>
+            <div class="market-row">
+              <span class="coin"><i class="coin-dot" style="background:#16a37e"></i>NXB</span>
+              <span class="spark spark-down"></span>
+              <span class="price">$28,059.35</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-11 col-md-4">
+          <div class="panel-card card-balance">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <i class="bi bi-list"></i>
+              <span class="card-label">Home</span>
+              <i class="bi bi-arrows-fullscreen"></i>
+            </div>
+            <div class="balance-figure">$<span data-count="15.47">0.00</span> <small>USD</small></div>
+            <svg viewBox="0 0 220 70" class="balance-chart" preserveAspectRatio="none">
+              <path class="chart-line" d="M0,50 C20,35 30,55 45,40 C60,25 70,45 85,30 C100,15 115,35 130,20 C145,8 160,25 175,15 C190,8 200,20 220,10" />
+            </svg>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <span class="card-label">Total balance</span>
+              <span class="badge-up">+$432.49 (+12%)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-11 col-md-4">
+          <div class="panel-card card-exchange">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <span class="card-label">Crypto exchange</span>
+              <i class="bi bi-arrow-repeat"></i>
+            </div>
+            <div class="exchange-row">
+              <span class="coin"><i class="coin-dot" style="background:#2b8fe0"></i>BTA</span>
+              <span class="price">40.679</span>
+              <span class="pct-up">+7.43%</span>
+            </div>
+            <div class="exchange-swap"><i class="bi bi-arrow-down-up"></i></div>
+            <div class="exchange-row">
+              <span class="coin"><i class="coin-dot" style="background:var(--accent)"></i>NBX</span>
+              <span class="price">1230.365</span>
+              <span class="pct-up">+0.143%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+<!-- ============ LOGO MARQUEE ============ -->
+<section class="marquee-section">
+  <p class="marquee-caption">Powering workflows for 2,500+ trading desks and builders</p>
+  <div class="marquee-track">
+    <div class="marquee-group">
+      <span>Bitora</span><span>Coinza</span><span>Chainly</span><span>Nexbit</span><span>Vaultis</span><span>Ledgerly</span>
+    </div>
+    <div class="marquee-group" aria-hidden="true">
+      <span>Bitora</span><span>Coinza</span><span>Chainly</span><span>Nexbit</span><span>Vaultis</span><span>Ledgerly</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES (BENTO) ============ -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow"><i class="bi bi-x-diamond"></i> Built for the trade</span>
+      <h2 class="section-title">Every tool, tuned<br>for one job each</h2>
+      <p class="section-sub">No noise, no fifty-tab dashboards. Six purpose-built surfaces that do exactly what their name says.</p>
+    </div>
+
+    <div class="bento-grid" data-reveal>
+      <div class="bento-card bento-lg">
+        <div class="bento-icon"><i class="bi bi-graph-up-arrow"></i></div>
+        <h3>Live market intelligence</h3>
+        <p>Depth, momentum, and order-flow shifts surfaced the second they matter — not a minute after.</p>
+        <div class="bento-visual mini-chart">
+          <svg viewBox="0 0 300 90" preserveAspectRatio="none">
+            <path class="mini-chart-fill" d="M0,70 C40,55 60,80 90,55 C120,30 150,60 180,40 C210,20 240,45 270,25 L300,15 L300,90 L0,90 Z"/>
+            <path class="mini-chart-line" d="M0,70 C40,55 60,80 90,55 C120,30 150,60 180,40 C210,20 240,45 270,25 L300,15"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="bento-card">
+        <div class="bento-icon"><i class="bi bi-shield-lock"></i></div>
+        <h3>Guarded execution</h3>
+        <p>Every order passes a risk check before it touches the market.</p>
+      </div>
+
+      <div class="bento-card">
+        <div class="bento-icon"><i class="bi bi-lightning-charge"></i></div>
+        <h3>Sub-second fills</h3>
+        <p>Routed through the deepest book across five liquidity venues.</p>
+      </div>
+
+      <div class="bento-card">
+        <div class="bento-icon"><i class="bi bi-wallet2"></i></div>
+        <h3>One honest wallet</h3>
+        <p>Balances, fees, and history reconciled in real time — no surprises at withdrawal.</p>
+      </div>
+
+      <div class="bento-card bento-wide">
+        <div class="bento-icon"><i class="bi bi-cpu"></i></div>
+        <h3>AI trade companion</h3>
+        <p>Ask it why the market moved, or let it flag setups that match your own rules.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLATFORM SHOWCASE ============ -->
+<section class="section section-dark" id="platform">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5" data-reveal>
+        <span class="eyebrow eyebrow-light"><i class="bi bi-x-diamond"></i> Inside the platform</span>
+        <h2 class="section-title light">Your balance,<br>always in focus</h2>
+        <p class="section-sub light">Track performance across every asset with one line that never lies — reconciled to the second, not the session.</p>
+        <ul class="check-list">
+          <li><i class="bi bi-check2"></i> Realised vs. unrealised P&L, split automatically</li>
+          <li><i class="bi bi-check2"></i> Fee breakdown on every single trade</li>
+          <li><i class="bi bi-check2"></i> Export-ready statements, one tap away</li>
+        </ul>
+        <a href="#cta" class="btn btn-earnx-solid">Explore the dashboard <i class="bi bi-arrow-up-right"></i></a>
+      </div>
+      <div class="col-lg-7" data-reveal>
+        <div class="showcase-card">
+          <div class="d-flex justify-content-between align-items-start flex-wrap gap-3 mb-4">
+            <div>
+              <span class="card-label">Total balance</span>
+              <div class="showcase-balance">$<span data-count="154750.75">0</span></div>
+              <span class="badge-up">+$4,382 today</span>
+            </div>
+            <div class="range-tabs">
+              <button class="active">1M</button><button>3M</button><button>1Y</button><button>All</button>
+            </div>
+          </div>
+          <svg viewBox="0 0 600 200" class="showcase-chart" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.28"/>
+                <stop offset="100%" stop-color="var(--accent)" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path class="showcase-area" d="M0,150 C50,120 90,170 140,120 C190,70 230,140 280,100 C330,60 370,110 420,70 C470,30 520,90 570,50 L600,40 L600,200 L0,200 Z" fill="url(#areaGrad)"/>
+            <path class="showcase-line" d="M0,150 C50,120 90,170 140,120 C190,70 230,140 280,100 C330,60 370,110 420,70 C470,30 520,90 570,50 L600,40"/>
+          </svg>
+          <div class="d-flex justify-content-between showcase-foot">
+            <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECURITY / TRUST ============ -->
+<section class="section" id="security">
+  <div class="container">
+    <div class="row g-4 align-items-stretch">
+      <div class="col-lg-6" data-reveal>
+        <div class="trust-card">
+          <div class="d-flex justify-content-between align-items-center mb-4">
+            <h3 class="mb-0">Recent activity</h3>
+            <span class="card-link">View all</span>
+          </div>
+          <div class="activity-row">
+            <span class="avatar" style="background:#efe6ff;color:#7c5cff">RB</span>
+            <span class="activity-name">Robert Brian</span>
+            <span class="activity-amt up">+$28,059.35</span>
+          </div>
+          <div class="activity-row">
+            <span class="avatar" style="background:#e4f6ee;color:#16a37e">CH</span>
+            <span class="activity-name">Courtney Henry</span>
+            <span class="activity-amt up">+$1,856.20</span>
+          </div>
+          <div class="activity-row">
+            <span class="avatar" style="background:var(--accent-soft);color:var(--accent-dark)">CF</span>
+            <span class="activity-name">Cody Fisher</span>
+            <span class="activity-amt down">$0.51</span>
+          </div>
+          <div class="activity-row">
+            <span class="avatar" style="background:#e6f0ff;color:#2b8fe0">DR</span>
+            <span class="activity-name">Darlene Robertson</span>
+            <span class="activity-amt up">+$100.75</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-reveal>
+        <div class="trust-card trust-shield">
+          <h3>Bank-grade custody</h3>
+          <p class="section-sub mb-4">Assets held across cold, multi-sig storage with continuous third-party audits.</p>
+          <div class="shield-visual">
+            <div class="shield-ring ring-1"></div>
+            <div class="shield-ring ring-2"></div>
+            <i class="bi bi-shield-check shield-icon"></i>
+          </div>
+          <div class="row g-3 mt-4 text-center">
+            <div class="col-4">
+              <div class="stat-number" data-count="99.98" data-suffix="%">0</div>
+              <div class="stat-label">Uptime</div>
+            </div>
+            <div class="col-4">
+              <div class="stat-number" data-count="180" data-suffix="k+">0</div>
+              <div class="stat-label">Traders</div>
+            </div>
+            <div class="col-4">
+              <div class="stat-number" data-count="24" data-suffix="/7">0</div>
+              <div class="stat-label">Monitoring</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow"><i class="bi bi-x-diamond"></i> Trusted by traders</span>
+      <h2 class="section-title">Word from the desk,<br>not the marketing team</h2>
+    </div>
+
+    <div class="testi-track" data-reveal>
+      <div class="testi-card">
+        <p>"EarnX cut the time I spend reconciling positions to almost nothing. The balance line is finally something I trust without double-checking."</p>
+        <div class="testi-person">
+          <span class="avatar" style="background:#efe6ff;color:#7c5cff">AK</span>
+          <div><strong>Aditi Kapoor</strong><span>Swing trader, Chandigarh</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <p>"The AI flags are opinionated in the right way — it tells me what changed, not just that something did. That alone justified switching."</p>
+        <div class="testi-person">
+          <span class="avatar" style="background:#e4f6ee;color:#16a37e">MS</span>
+          <div><strong>Marcus Steele</strong><span>Portfolio manager</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <p>"Execution feels instant even on volatile days. I've stopped watching the confirmation screen out of habit."</p>
+        <div class="testi-person">
+          <span class="avatar" style="background:var(--accent-soft);color:var(--accent-dark)">JR</span>
+          <div><strong>Jonas Reyes</strong><span>Day trader</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4" data-reveal>
+        <span class="eyebrow"><i class="bi bi-x-diamond"></i> FAQ</span>
+        <h2 class="section-title">Questions,<br>answered plainly</h2>
+        <p class="section-sub">Can't find what you're after? <a href="#cta" class="inline-link">Talk to the team <i class="bi bi-arrow-up-right"></i></a></p>
+      </div>
+      <div class="col-lg-8" data-reveal>
+        <div class="accordion earnx-accordion" id="faqAccordion">
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                Is my money actually safe with EarnX?
+              </button>
+            </h3>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Yes. The majority of assets sit in cold, multi-signature storage, with independent audits run continuously rather than on a schedule.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                What does the AI companion actually do?
+              </button>
+            </h3>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">It watches order flow and volatility against the rules you set, then surfaces plain-language explanations for moves — never silent auto-trading unless you turn it on.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                How fast are withdrawals processed?
+              </button>
+            </h3>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Most withdrawals clear in under ten minutes. Larger amounts route through an additional manual security check, which can take longer.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                Do I need experience to start?
+              </button>
+            </h3>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">No. The dashboard is built to be readable on day one, and the AI companion explains context as you go rather than assuming you already know it.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                What are the trading fees?
+              </button>
+            </h3>
+            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Fees scale down with monthly volume, starting low and shown up front on every order — never buried in the spread.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta-section" id="cta">
+  <div class="container">
+    <div class="cta-box" data-reveal>
+      <span class="cta-x">×</span>
+      <h2>Ready to trade<br>with intent?</h2>
+      <p>Set up your account in minutes. No card required to explore the dashboard.</p>
+      <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+        <a href="#" class="btn btn-light-solid btn-lg">Create free account</a>
+        <a href="#" class="btn btn-earnx-ghost-dark btn-lg">Book a walkthrough</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <img src="assets/images/logo.png" alt="EarnX" height="22" class="mb-3">
+        <p class="footer-tag">Trade with clarity. Earn with intent.</p>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Product</h6>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#platform">Platform</a></li>
+          <li><a href="#security">Security</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Company</h6>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Resources</h6>
+        <ul>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#">Docs</a></li>
+          <li><a href="#">Status</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Follow</h6>
+        <ul>
+          <li><a href="#"><i class="bi bi-twitter-x me-2"></i>X</a></li>
+          <li><a href="#"><i class="bi bi-discord me-2"></i>Discord</a></li>
+          <li><a href="#"><i class="bi bi-linkedin me-2"></i>LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 EarnX. All rights reserved.</span>
+      <span class="footer-links"><a href="#">Privacy</a><a href="#">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+<a href="#top" class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i class="bi bi-arrow-up"></i></a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
